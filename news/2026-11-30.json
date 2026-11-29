@@ -1,0 +1,81 @@
+{
+ "date": "2026-11-30",
+ "method": "markov2",
+ "title": "富山の社会人野球・現代ユニコーンズ解散か KTへの期待",
+ "segments": [
+  {
+   "text": "富山",
+   "source": 0
+  },
+  {
+   "text": "の",
+   "source": 1
+  },
+  {
+   "text": "社会人",
+   "source": 2
+  },
+  {
+   "text": "野球",
+   "source": 3
+  },
+  {
+   "text": "・",
+   "source": 4
+  },
+  {
+   "text": "現代",
+   "source": 5
+  },
+  {
+   "text": "ユニコーンズ解散か KTへの",
+   "source": 6
+  },
+  {
+   "text": "期待",
+   "source": 7
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "富山のサッカー社会人新チーム名は「カターレ富山」",
+   "url": "https://ja.wikinews.org/wiki/%E5%AF%8C%E5%B1%B1%E3%81%AE%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E7%A4%BE%E4%BC%9A%E4%BA%BA%E6%96%B0%E3%83%81%E3%83%BC%E3%83%A0%E5%90%8D%E3%81%AF%E3%80%8C%E3%82%AB%E3%82%BF%E3%83%BC%E3%83%AC%E5%AF%8C%E5%B1%B1%E3%80%8D"
+  },
+  {
+   "id": 1,
+   "title": "富山のプールで5歳男児が死亡",
+   "url": "https://ja.wikinews.org/wiki/%E5%AF%8C%E5%B1%B1%E3%81%AE%E3%83%97%E3%83%BC%E3%83%AB%E3%81%A75%E6%AD%B3%E7%94%B7%E5%85%90%E3%81%8C%E6%AD%BB%E4%BA%A1"
+  },
+  {
+   "id": 2,
+   "title": "富山の社会人サッカー2チームが統合、Jリーグ入り目指す",
+   "url": "https://ja.wikinews.org/wiki/%E5%AF%8C%E5%B1%B1%E3%81%AE%E7%A4%BE%E4%BC%9A%E4%BA%BA%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC2%E3%83%81%E3%83%BC%E3%83%A0%E3%81%8C%E7%B5%B1%E5%90%88%E3%80%81J%E3%83%AA%E3%83%BC%E3%82%B0%E5%85%A5%E3%82%8A%E7%9B%AE%E6%8C%87%E3%81%99"
+  },
+  {
+   "id": 3,
+   "title": "吉本興業、社会人野球部を結成へ",
+   "url": "https://ja.wikinews.org/wiki/%E5%90%89%E6%9C%AC%E8%88%88%E6%A5%AD%E3%80%81%E7%A4%BE%E4%BC%9A%E4%BA%BA%E9%87%8E%E7%90%83%E9%83%A8%E3%82%92%E7%B5%90%E6%88%90%E3%81%B8"
+  },
+  {
+   "id": 4,
+   "title": "社会人野球・シダックス活動停止へ 2006年限りで",
+   "url": "https://ja.wikinews.org/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%BA%E9%87%8E%E7%90%83%E3%83%BB%E3%82%B7%E3%83%80%E3%83%83%E3%82%AF%E3%82%B9%E6%B4%BB%E5%8B%95%E5%81%9C%E6%AD%A2%E3%81%B8_2006%E5%B9%B4%E9%99%90%E3%82%8A%E3%81%A7"
+  },
+  {
+   "id": 5,
+   "title": "韓国野球・現代ユニコーンズ 投資ファンド会社へ球団譲渡",
+   "url": "https://ja.wikinews.org/wiki/%E9%9F%93%E5%9B%BD%E9%87%8E%E7%90%83%E3%83%BB%E7%8F%BE%E4%BB%A3%E3%83%A6%E3%83%8B%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%BA_%E6%8A%95%E8%B3%87%E3%83%95%E3%82%A1%E3%83%B3%E3%83%89%E4%BC%9A%E7%A4%BE%E3%81%B8%E7%90%83%E5%9B%A3%E8%AD%B2%E6%B8%A1"
+  },
+  {
+   "id": 6,
+   "title": "韓国野球・現代ユニコーンズ解散か KTへの売却白紙に",
+   "url": "https://ja.wikinews.org/wiki/%E9%9F%93%E5%9B%BD%E9%87%8E%E7%90%83%E3%83%BB%E7%8F%BE%E4%BB%A3%E3%83%A6%E3%83%8B%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%BA%E8%A7%A3%E6%95%A3%E3%81%8B_KT%E3%81%B8%E3%81%AE%E5%A3%B2%E5%8D%B4%E7%99%BD%E7%B4%99%E3%81%AB"
+  },
+  {
+   "id": 7,
+   "title": "H-IIAロケット9号機打ち上げ成功、商業打ち上げへの期待高まる",
+   "url": "https://ja.wikinews.org/wiki/H-IIA%E3%83%AD%E3%82%B1%E3%83%83%E3%83%889%E5%8F%B7%E6%A9%9F%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%E6%88%90%E5%8A%9F%E3%80%81%E5%95%86%E6%A5%AD%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%E3%81%B8%E3%81%AE%E6%9C%9F%E5%BE%85%E9%AB%98%E3%81%BE%E3%82%8B"
+  }
+ ]
+}
