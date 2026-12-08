@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-08",
+ "method": "markov2",
+ "title": "イスラエルとヒズボラの戦闘が拡大、希望枠は廃止",
+ "segments": [
+  {
+   "text": "イスラエル",
+   "source": 0
+  },
+  {
+   "text": "と",
+   "source": 1
+  },
+  {
+   "text": "ヒズボラ",
+   "source": 2
+  },
+  {
+   "text": "の戦闘",
+   "source": 3
+  },
+  {
+   "text": "が拡大",
+   "source": 4
+  },
+  {
+   "text": "、",
+   "source": 5
+  },
+  {
+   "text": "希望枠は廃止",
+   "source": 6
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "イスラエル軍が空爆、ハマス幹部殺害",
+   "url": "https://ja.wikinews.org/wiki/%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB%E8%BB%8D%E3%81%8C%E7%A9%BA%E7%88%86%E3%80%81%E3%83%8F%E3%83%9E%E3%82%B9%E5%B9%B9%E9%83%A8%E6%AE%BA%E5%AE%B3"
+  },
+  {
+   "id": 1,
+   "title": "イスラエルとバーレーン 国交正常化で合意",
+   "url": "https://ja.wikinews.org/wiki/%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB%E3%81%A8%E3%83%90%E3%83%BC%E3%83%AC%E3%83%BC%E3%83%B3_%E5%9B%BD%E4%BA%A4%E6%AD%A3%E5%B8%B8%E5%8C%96%E3%81%A7%E5%90%88%E6%84%8F"
+  },
+  {
+   "id": 2,
+   "title": "イスラエルとヒズボラ、安保理決議を受け停戦",
+   "url": "https://ja.wikinews.org/wiki/%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB%E3%81%A8%E3%83%92%E3%82%BA%E3%83%9C%E3%83%A9%E3%80%81%E5%AE%89%E4%BF%9D%E7%90%86%E6%B1%BA%E8%AD%B0%E3%82%92%E5%8F%97%E3%81%91%E5%81%9C%E6%88%A6"
+  },
+  {
+   "id": 3,
+   "title": "イスラエル軍とヒズボラの戦闘続く、死者は200人を突破",
+   "url": "https://ja.wikinews.org/wiki/%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB%E8%BB%8D%E3%81%A8%E3%83%92%E3%82%BA%E3%83%9C%E3%83%A9%E3%81%AE%E6%88%A6%E9%97%98%E7%B6%9A%E3%81%8F%E3%80%81%E6%AD%BB%E8%80%85%E3%81%AF200%E4%BA%BA%E3%82%92%E7%AA%81%E7%A0%B4"
+  },
+  {
+   "id": 4,
+   "title": "国軍とLTTEの戦闘が拡大、死者200人近くに―スリランカ北東部",
+   "url": "https://ja.wikinews.org/wiki/%E5%9B%BD%E8%BB%8D%E3%81%A8LTTE%E3%81%AE%E6%88%A6%E9%97%98%E3%81%8C%E6%8B%A1%E5%A4%A7%E3%80%81%E6%AD%BB%E8%80%85200%E4%BA%BA%E8%BF%91%E3%81%8F%E3%81%AB%E2%80%95%E3%82%B9%E3%83%AA%E3%83%A9%E3%83%B3%E3%82%AB%E5%8C%97%E6%9D%B1%E9%83%A8"
+  },
+  {
+   "id": 5,
+   "title": "中国・雲南省の地震から3日 - 被害が拡大、救助活動に困難も",
+   "url": "https://ja.wikinews.org/wiki/%E4%B8%AD%E5%9B%BD%E3%83%BB%E9%9B%B2%E5%8D%97%E7%9C%81%E3%81%AE%E5%9C%B0%E9%9C%87%E3%81%8B%E3%82%893%E6%97%A5_-_%E8%A2%AB%E5%AE%B3%E3%81%8C%E6%8B%A1%E5%A4%A7%E3%80%81%E6%95%91%E5%8A%A9%E6%B4%BB%E5%8B%95%E3%81%AB%E5%9B%B0%E9%9B%A3%E3%82%82"
+  },
+  {
+   "id": 6,
+   "title": "2009選抜高校野球 21世紀枠を3チームに拡大、希望枠は廃止",
+   "url": "https://ja.wikinews.org/wiki/2009%E9%81%B8%E6%8A%9C%E9%AB%98%E6%A0%A1%E9%87%8E%E7%90%83_21%E4%B8%96%E7%B4%80%E6%9E%A0%E3%82%923%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AB%E6%8B%A1%E5%A4%A7%E3%80%81%E5%B8%8C%E6%9C%9B%E6%9E%A0%E3%81%AF%E5%BB%83%E6%AD%A2"
+  }
+ ]
+}
