@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-14",
+ "method": "markov2",
+ "title": "2009衆院選 民主党が第1声・宇井さんが乳がんを公表",
+ "segments": [
+  {
+   "text": "2009",
+   "source": 0
+  },
+  {
+   "text": "衆院",
+   "source": 1
+  },
+  {
+   "text": "選",
+   "source": 2
+  },
+  {
+   "text": " ",
+   "source": 3
+  },
+  {
+   "text": "民主党",
+   "source": 4
+  },
+  {
+   "text": "が第1",
+   "source": 5
+  },
+  {
+   "text": "声・宇井さんが",
+   "source": 6
+  },
+  {
+   "text": "乳がんを公表",
+   "source": 7
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "2009衆院選 日本全国で1374人が立候補し選挙戦開始",
+   "url": "https://ja.wikinews.org/wiki/2009%E8%A1%86%E9%99%A2%E9%81%B8_%E6%97%A5%E6%9C%AC%E5%85%A8%E5%9B%BD%E3%81%A71374%E4%BA%BA%E3%81%8C%E7%AB%8B%E5%80%99%E8%A3%9C%E3%81%97%E9%81%B8%E6%8C%99%E6%88%A6%E9%96%8B%E5%A7%8B"
+  },
+  {
+   "id": 1,
+   "title": "2009衆院選 大敗の自民党、麻生総裁辞任表明 9月に新総裁選",
+   "url": "https://ja.wikinews.org/wiki/2009%E8%A1%86%E9%99%A2%E9%81%B8_%E5%A4%A7%E6%95%97%E3%81%AE%E8%87%AA%E6%B0%91%E5%85%9A%E3%80%81%E9%BA%BB%E7%94%9F%E7%B7%8F%E8%A3%81%E8%BE%9E%E4%BB%BB%E8%A1%A8%E6%98%8E_9%E6%9C%88%E3%81%AB%E6%96%B0%E7%B7%8F%E8%A3%81%E9%81%B8"
+  },
+  {
+   "id": 2,
+   "title": "2009衆院選・8月30日投開票へ 与党協議",
+   "url": "https://ja.wikinews.org/wiki/2009%E8%A1%86%E9%99%A2%E9%81%B8%E3%83%BB8%E6%9C%8830%E6%97%A5%E6%8A%95%E9%96%8B%E7%A5%A8%E3%81%B8_%E4%B8%8E%E5%85%9A%E5%8D%94%E8%AD%B0"
+  },
+  {
+   "id": 3,
+   "title": "2009衆院選 大阪市阿倍野区でも投票用紙の交付ミス",
+   "url": "https://ja.wikinews.org/wiki/2009%E8%A1%86%E9%99%A2%E9%81%B8_%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E3%81%A7%E3%82%82%E6%8A%95%E7%A5%A8%E7%94%A8%E7%B4%99%E3%81%AE%E4%BA%A4%E4%BB%98%E3%83%9F%E3%82%B9"
+  },
+  {
+   "id": 4,
+   "title": "東京都議選 民主党が第1党に 自民・公明過半数割れ",
+   "url": "https://ja.wikinews.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%AD%B0%E9%81%B8_%E6%B0%91%E4%B8%BB%E5%85%9A%E3%81%8C%E7%AC%AC1%E5%85%9A%E3%81%AB_%E8%87%AA%E6%B0%91%E3%83%BB%E5%85%AC%E6%98%8E%E9%81%8E%E5%8D%8A%E6%95%B0%E5%89%B2%E3%82%8C"
+  },
+  {
+   "id": 5,
+   "title": "参議院選挙、自民党惨敗 民主党が第1党に",
+   "url": "https://ja.wikinews.org/wiki/%E5%8F%82%E8%AD%B0%E9%99%A2%E9%81%B8%E6%8C%99%E3%80%81%E8%87%AA%E6%B0%91%E5%85%9A%E6%83%A8%E6%95%97_%E6%B0%91%E4%B8%BB%E5%85%9A%E3%81%8C%E7%AC%AC1%E5%85%9A%E3%81%AB"
+  },
+  {
+   "id": 6,
+   "title": "日本の民放ラジオ第1声・宇井さんが火災で焼死",
+   "url": "https://ja.wikinews.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B0%91%E6%94%BE%E3%83%A9%E3%82%B8%E3%82%AA%E7%AC%AC1%E5%A3%B0%E3%83%BB%E5%AE%87%E4%BA%95%E3%81%95%E3%82%93%E3%81%8C%E7%81%AB%E7%81%BD%E3%81%A7%E7%84%BC%E6%AD%BB"
+  },
+  {
+   "id": 7,
+   "title": "宮崎萬純さんが乳がんを公表",
+   "url": "https://ja.wikinews.org/wiki/%E5%AE%AE%E5%B4%8E%E8%90%AC%E7%B4%94%E3%81%95%E3%82%93%E3%81%8C%E4%B9%B3%E3%81%8C%E3%82%93%E3%82%92%E5%85%AC%E8%A1%A8"
+  }
+ ]
+}
