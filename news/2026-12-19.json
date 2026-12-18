@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-19",
+ "method": "splice",
+ "title": "TBSラジオ局のインタビューで本音語る",
+ "segments": [
+  {
+   "text": "TBSラジオ",
+   "source": 0
+  },
+  {
+   "text": "局のインタビューで本音語る",
+   "source": 1
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "TBSラジオの学童向け教養番組「全国こども電話相談室」50年の歴史に幕を下ろす 3月一杯で",
+   "url": "https://ja.wikinews.org/wiki/TBS%E3%83%A9%E3%82%B8%E3%82%AA%E3%81%AE%E5%AD%A6%E7%AB%A5%E5%90%91%E3%81%91%E6%95%99%E9%A4%8A%E7%95%AA%E7%B5%84%E3%80%8C%E5%85%A8%E5%9B%BD%E3%81%93%E3%81%A9%E3%82%82%E9%9B%BB%E8%A9%B1%E7%9B%B8%E8%AB%87%E5%AE%A4%E3%80%8D50%E5%B9%B4%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%81%AB%E5%B9%95%E3%82%92%E4%B8%8B%E3%82%8D%E3%81%99_3%E6%9C%88%E4%B8%80%E6%9D%AF%E3%81%A7"
+  },
+  {
+   "id": 1,
+   "title": "FIFAのブラッター会長 フランスのラジオ局のインタビューで本音語る",
+   "url": "https://ja.wikinews.org/wiki/FIFA%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%BF%E3%83%BC%E4%BC%9A%E9%95%B7_%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E5%B1%80%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%81%A7%E6%9C%AC%E9%9F%B3%E8%AA%9E%E3%82%8B"
+  }
+ ]
+}
