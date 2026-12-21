@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-22",
+ "method": "markov2",
+ "title": "新しく浮上した珍しい本の発表会が勧告",
+ "segments": [
+  {
+   "text": "新しく浮上した",
+   "source": 0
+  },
+  {
+   "text": "珍しい本の",
+   "source": 1
+  },
+  {
+   "text": "発表会",
+   "source": 2
+  },
+  {
+   "text": "が",
+   "source": 1
+  },
+  {
+   "text": "勧告",
+   "source": 3
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "新しく浮上した政治資金疑惑で舛添東京都知事が5月20日の会見で説明へ",
+   "url": "https://ja.wikinews.org/wiki/%E6%96%B0%E3%81%97%E3%81%8F%E6%B5%AE%E4%B8%8A%E3%81%97%E3%81%9F%E6%94%BF%E6%B2%BB%E8%B3%87%E9%87%91%E7%96%91%E6%83%91%E3%81%A7%E8%88%9B%E6%B7%BB%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9F%A5%E4%BA%8B%E3%81%8C5%E6%9C%8820%E6%97%A5%E3%81%AE%E4%BC%9A%E8%A6%8B%E3%81%A7%E8%AA%AC%E6%98%8E%E3%81%B8"
+  },
+  {
+   "id": 1,
+   "title": "ロシアの旅行者が作成した珍しい本の発表会が開催される",
+   "url": "https://ja.wikinews.org/wiki/%E3%83%AD%E3%82%B7%E3%82%A2%E3%81%AE%E6%97%85%E8%A1%8C%E8%80%85%E3%81%8C%E4%BD%9C%E6%88%90%E3%81%97%E3%81%9F%E7%8F%8D%E3%81%97%E3%81%84%E6%9C%AC%E3%81%AE%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%82%8B"
+  },
+  {
+   "id": 2,
+   "title": "ロシアの旅行作家が制作した本の発表会が行われる",
+   "url": "https://ja.wikinews.org/wiki/%E3%83%AD%E3%82%B7%E3%82%A2%E3%81%AE%E6%97%85%E8%A1%8C%E4%BD%9C%E5%AE%B6%E3%81%8C%E5%88%B6%E4%BD%9C%E3%81%97%E3%81%9F%E6%9C%AC%E3%81%AE%E7%99%BA%E8%A1%A8%E4%BC%9A%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%82%8B"
+  },
+  {
+   "id": 3,
+   "title": "ルーマニアとブルガリア、来年1月にもEU加盟か—EU欧州委員会が勧告",
+   "url": "https://ja.wikinews.org/wiki/%E3%83%AB%E3%83%BC%E3%83%9E%E3%83%8B%E3%82%A2%E3%81%A8%E3%83%96%E3%83%AB%E3%82%AC%E3%83%AA%E3%82%A2%E3%80%81%E6%9D%A5%E5%B9%B41%E6%9C%88%E3%81%AB%E3%82%82EU%E5%8A%A0%E7%9B%9F%E3%81%8B%E2%80%94EU%E6%AC%A7%E5%B7%9E%E5%A7%94%E5%93%A1%E4%BC%9A%E3%81%8C%E5%8B%A7%E5%91%8A"
+  }
+ ]
+}
