@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-25",
+ "method": "splice",
+ "title": "ベランダに宙づりにされて11m落下、車多数被害",
+ "segments": [
+  {
+   "text": "ベランダに宙づりにされて11m落下",
+   "source": 0
+  },
+  {
+   "text": "、車多数被害",
+   "source": 1
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "ベランダに宙づりにされて11m落下、軽傷",
+   "url": "https://ja.wikinews.org/wiki/%E3%83%99%E3%83%A9%E3%83%B3%E3%83%80%E3%81%AB%E5%AE%99%E3%81%A5%E3%82%8A%E3%81%AB%E3%81%95%E3%82%8C%E3%81%A611m%E8%90%BD%E4%B8%8B%E3%80%81%E8%BB%BD%E5%82%B7"
+  },
+  {
+   "id": 1,
+   "title": "首都高速道路の建設現場でモルタルが流出し落下、車多数被害",
+   "url": "https://ja.wikinews.org/wiki/%E9%A6%96%E9%83%BD%E9%AB%98%E9%80%9F%E9%81%93%E8%B7%AF%E3%81%AE%E5%BB%BA%E8%A8%AD%E7%8F%BE%E5%A0%B4%E3%81%A7%E3%83%A2%E3%83%AB%E3%82%BF%E3%83%AB%E3%81%8C%E6%B5%81%E5%87%BA%E3%81%97%E8%90%BD%E4%B8%8B%E3%80%81%E8%BB%8A%E5%A4%9A%E6%95%B0%E8%A2%AB%E5%AE%B3"
+  }
+ ]
+}
