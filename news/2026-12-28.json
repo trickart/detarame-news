@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-28",
+ "method": "markov2",
+ "title": "ウズベク、アンディジャン事件裁判続く―米軍基地で竜巻が原因",
+ "segments": [
+  {
+   "text": "ウズベク、アンディジャン事件裁判続く―米軍",
+   "source": 0
+  },
+  {
+   "text": "基地で竜巻",
+   "source": 1
+  },
+  {
+   "text": "が",
+   "source": 2
+  },
+  {
+   "text": "原因",
+   "source": 3
+  }
+ ],
+ "sources": [
+  {
+   "id": 0,
+   "title": "ウズベク、アンディジャン事件裁判続く―米軍は撤退",
+   "url": "https://ja.wikinews.org/wiki/%E3%82%A6%E3%82%BA%E3%83%99%E3%82%AF%E3%80%81%E3%82%A2%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B8%E3%83%A3%E3%83%B3%E4%BA%8B%E4%BB%B6%E8%A3%81%E5%88%A4%E7%B6%9A%E3%81%8F%E2%80%95%E7%B1%B3%E8%BB%8D%E3%81%AF%E6%92%A4%E9%80%80"
+  },
+  {
+   "id": 1,
+   "title": "沖縄の米軍基地で竜巻",
+   "url": "https://ja.wikinews.org/wiki/%E6%B2%96%E7%B8%84%E3%81%AE%E7%B1%B3%E8%BB%8D%E5%9F%BA%E5%9C%B0%E3%81%A7%E7%AB%9C%E5%B7%BB"
+  },
+  {
+   "id": 2,
+   "title": "北海道佐呂間町で竜巻が発生、複数が死亡",
+   "url": "https://ja.wikinews.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E4%BD%90%E5%91%82%E9%96%93%E7%94%BA%E3%81%A7%E7%AB%9C%E5%B7%BB%E3%81%8C%E7%99%BA%E7%94%9F%E3%80%81%E8%A4%87%E6%95%B0%E3%81%8C%E6%AD%BB%E4%BA%A1"
+  },
+  {
+   "id": 3,
+   "title": "宮崎で起きた突風は竜巻が原因か?",
+   "url": "https://ja.wikinews.org/wiki/%E5%AE%AE%E5%B4%8E%E3%81%A7%E8%B5%B7%E3%81%8D%E3%81%9F%E7%AA%81%E9%A2%A8%E3%81%AF%E7%AB%9C%E5%B7%BB%E3%81%8C%E5%8E%9F%E5%9B%A0%E3%81%8B%3F"
+  }
+ ]
+}
